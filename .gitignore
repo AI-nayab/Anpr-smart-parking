@@ -1,0 +1,78 @@
+
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+
+# ===========================
+# Virtual Environments
+# ===========================
+.venv/
+venv/
+env/
+ENV/
+.env
+
+# ===========================
+# Sensitive / Secrets
+# ===========================
+.env
+secrets.py
+
+# ===========================
+# YOLO / ML Models
+# ===========================
+models/*.pt
+models/*.onnx
+models/*.weights
+!models/.gitkeep
+
+# ===========================
+# Data & Reports
+# ===========================
+data/*.csv
+data/*.json
+reports/*.pdf
+reports/*.csv
+!data/.gitkeep
+!reports/.gitkeep
+
+# ===========================
+# Streamlit
+# ===========================
+.streamlit/secrets.toml
+
+# ===========================
+# OS / IDE
+# ===========================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.iml
+
+# ===========================
+# Logs
+# ===========================
+*.log
+logs/
+

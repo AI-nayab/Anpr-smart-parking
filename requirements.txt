@@ -1,0 +1,23 @@
+# Core runtime
+streamlit>=1.40.0
+opencv-python-headless>=4.9.0.80
+easyocr>=1.7.1
+ultralytics>=8.3.0          # YOLO11 is included in ultralytics ≥8.2
+Pillow>=10.4.0
+numpy>=1.26.0
+
+# Database
+mysql-connector-python>=9.0.0
+python-dotenv>=1.0.0
+
+# Data & reporting
+pandas>=2.2.0
+plotly>=5.22.0
+fpdf2>=2.7.9
+
+# Utilities
+huggingface_hub>=0.23.0
+tqdm>=4.66.0
+
+# Testing
+pytest>=8.0
